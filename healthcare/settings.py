@@ -84,9 +84,9 @@ WSGI_APPLICATION = 'healthcare.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': config('DB_NAME'),
-        'USER': config('DB_USER'),
-        'PASSWORD': config('DB_PASSWORD'),
+        'NAME': config('healthcare'),
+        'USER': config('root'),
+        'PASSWORD': config('abcd1234'),
         'HOST': 'localhost',
         'PORT': '5432',
     }
